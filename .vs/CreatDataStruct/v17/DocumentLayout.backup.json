@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\CreatDataStruct\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2035E748-08D9-4101-9CBF-D190DE0FA7EE}|LinkedList\\LinkedList.csproj|d:\\c#\\creatdatastruct\\linkedlist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2035E748-08D9-4101-9CBF-D190DE0FA7EE}|LinkedList\\LinkedList.csproj|solutionrelative:linkedlist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2035E748-08D9-4101-9CBF-D190DE0FA7EE}|LinkedList\\LinkedList.csproj|d:\\c#\\creatdatastruct\\linkedlist\\binarysearchtree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2035E748-08D9-4101-9CBF-D190DE0FA7EE}|LinkedList\\LinkedList.csproj|solutionrelative:linkedlist\\binarysearchtree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2035E748-08D9-4101-9CBF-D190DE0FA7EE}|LinkedList\\LinkedList.csproj|d:\\c#\\creatdatastruct\\linkedlist\\linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2035E748-08D9-4101-9CBF-D190DE0FA7EE}|LinkedList\\LinkedList.csproj|solutionrelative:linkedlist\\linkedlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2035E748-08D9-4101-9CBF-D190DE0FA7EE}|LinkedList\\LinkedList.csproj|d:\\c#\\creatdatastruct\\linkedlist\\list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2035E748-08D9-4101-9CBF-D190DE0FA7EE}|LinkedList\\LinkedList.csproj|solutionrelative:linkedlist\\list.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BinarySearchTree.cs",
+              "DocumentMoniker": "D:\\C#\\CreatDataStruct\\LinkedList\\BinarySearchTree.cs",
+              "RelativeDocumentMoniker": "LinkedList\\BinarySearchTree.cs",
+              "ToolTip": "D:\\C#\\CreatDataStruct\\LinkedList\\BinarySearchTree.cs",
+              "RelativeToolTip": "LinkedList\\BinarySearchTree.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAcwEAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T10:43:22.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LinkedList.cs",
+              "DocumentMoniker": "D:\\C#\\CreatDataStruct\\LinkedList\\LinkedList.cs",
+              "RelativeDocumentMoniker": "LinkedList\\LinkedList.cs",
+              "ToolTip": "D:\\C#\\CreatDataStruct\\LinkedList\\LinkedList.cs",
+              "RelativeToolTip": "LinkedList\\LinkedList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T10:36:21.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "List.cs",
+              "DocumentMoniker": "D:\\C#\\CreatDataStruct\\LinkedList\\List.cs",
+              "RelativeDocumentMoniker": "LinkedList\\List.cs",
+              "ToolTip": "D:\\C#\\CreatDataStruct\\LinkedList\\List.cs",
+              "RelativeToolTip": "LinkedList\\List.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T10:36:09.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\CreatDataStruct\\LinkedList\\Program.cs",
+              "RelativeDocumentMoniker": "LinkedList\\Program.cs",
+              "ToolTip": "D:\\C#\\CreatDataStruct\\LinkedList\\Program.cs",
+              "RelativeToolTip": "LinkedList\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA5wBgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T07:53:06.729Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
