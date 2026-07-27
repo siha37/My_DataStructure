@@ -1,11 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37411.7 d17.14
+VisualStudioVersion = 17.14.37411.7
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "List", "CreateDataStruct\List.csproj", "{AB693546-8EB2-4B45-8861-BA6AAF9ED618}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkedList", "LinkedList\LinkedList.csproj", "{2035E748-08D9-4101-9CBF-D190DE0FA7EE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyDataStructure", "LinkedList\MyDataStructure.csproj", "{2035E748-08D9-4101-9CBF-D190DE0FA7EE}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -13,10 +11,6 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{AB693546-8EB2-4B45-8861-BA6AAF9ED618}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{AB693546-8EB2-4B45-8861-BA6AAF9ED618}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{AB693546-8EB2-4B45-8861-BA6AAF9ED618}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{AB693546-8EB2-4B45-8861-BA6AAF9ED618}.Release|Any CPU.Build.0 = Release|Any CPU
 		{2035E748-08D9-4101-9CBF-D190DE0FA7EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{2035E748-08D9-4101-9CBF-D190DE0FA7EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2035E748-08D9-4101-9CBF-D190DE0FA7EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
